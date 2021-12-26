@@ -1,2 +1,2 @@
-[[Home]]
-[[Getting started]]
+- [[Home]]
+- [[Getting started]]
