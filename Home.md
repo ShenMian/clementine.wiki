@@ -20,3 +20,6 @@
 ## 联系
 - [Telegram 群组](https://t.me/clementine_chat)
 - [Github Discussions](https://github.com/ShenMian/Clementine/discussions)
+
+## 翻译
+翻译工作将在 [Crowdin](https://crowdin.com/project/clementine) 上进行.  
